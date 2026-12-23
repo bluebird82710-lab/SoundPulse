@@ -1,0 +1,78 @@
+<resources>
+    <string name="app_name">SoundPulse</string>
+    <string name="widget_description">Quick toggle volume boost, adjust gain, and control bass from your home screen.</string>
+
+    <!-- Navigation -->
+    <string name="nav_boost">Boost</string>
+    <string name="nav_equalizer">Equalizer</string>
+    <string name="nav_settings">Controls</string>
+
+    <!-- Engine & Audio -->
+    <string name="engine_standby">Standby</string>
+    <string name="engine_active_global">Global mix active</string>
+    <string name="engine_active_session">Active on audio session</string>
+    <string name="engine_limited_rom">Device volume mode</string>
+    <string name="boost_on">Boost ON</string>
+    <string name="boost_off">Boost OFF</string>
+    <string name="volume_safety_warning">High boost active. Lower volume if audio distorts or to protect hearing.</string>
+    <string name="device_volume">Media volume</string>
+    <string name="bass_boost">Bass boost</string>
+    <string name="spatial_surround">Spatial 3D surround</string>
+    <string name="dolby_panel_title">System Sound &amp; Dolby Atmos</string>
+    <string name="dolby_open_btn">Open panel</string>
+    <string name="dolby_installed_desc">Launch your device\'s built-in Dolby Atmos or sound effects controller.</string>
+    <string name="dolby_fallback_desc">Opens system sound settings. Built-in Spatial 3D uses your device\'s audio virtualizer.</string>
+    <string name="equalizer_title">5-Band Equalizer</string>
+    <string name="reset_flat">Reset flat</string>
+
+    <!-- Notification -->
+    <string name="notif_channel_name">Sound Boost Engine</string>
+    <string name="notif_channel_desc">Keeps volume boost, bass boost, and equalizer active system-wide.</string>
+    <string name="notif_action_toggle">Toggle</string>
+    <string name="notif_action_reset">Reset</string>
+
+    <!-- Private DNS Guard -->
+    <string name="dns_guard_title">Private DNS Guard</string>
+    <string name="dns_status_off">Standard DNS (OK)</string>
+    <string name="dns_status_active">Private DNS active</string>
+    <string name="dns_open_settings">Open DNS settings</string>
+    <string name="dns_explanation">Android requires changing Private DNS inside system Network settings. Turn Private DNS off to avoid blocking ad-supported break checks.</string>
+
+    <!-- Ad Timer -->
+    <string name="ad_timer_title">30-Minute Session Break</string>
+    <string name="ad_break_heading">Time for a quick break</string>
+    <string name="ad_break_body">You have listened for 30 minutes. Sponsored break slot ready for Google AdMob interstitial integration.</string>
+    <string name="ad_break_dns_warning">Private DNS is currently enabled on this device. Please turn it off in system settings so ad-supported breaks load reliably.</string>
+    <string name="ad_break_resume">Resume listening</string>
+    <string name="ad_break_wait">Continue in %1$ds</string>
+    <string name="ad_timer_preview">Preview break</string>
+    <string name="ad_timer_reset">Reset 30m timer</string>
+
+    <!-- Theme & Widget -->
+    <string name="appearance_title">Appearance</string>
+    <string name="theme_system">System</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="widget_title">Home Screen Widget</string>
+    <string name="widget_pin_btn">Add to home screen</string>
+    <string name="widget_pin_unsupported">Long-press your home screen and choose Widgets → SoundPulse.</string>
+    <string name="safety_limiter_title">Hearing safety limiter</string>
+    <string name="safety_limiter_desc" formatted="false">Caps maximum boost gain at 160% instead of 200% to help protect speakers and ears.</string>
+
+    <!-- Widget strings -->
+    <string name="widget_toggle_cd">Toggle sound boost</string>
+    <string name="widget_minus_cd">Decrease boost by 10 percent</string>
+    <string name="widget_plus_cd">Increase boost by 10 percent</string>
+    <string name="widget_bass_cd">Toggle bass boost</string>
+    <string name="widget_open_cd">Open SoundPulse</string>
+
+    <!-- Google Mobile Ads (live AdMob IDs) -->
+    <string name="admob_app_id" translatable="false">ca-app-pub-2463317071688739~1903466266</string>
+    <string name="admob_interstitial_unit_id" translatable="false">ca-app-pub-2463317071688739/4471442364</string>
+    <string name="admob_banner_unit_id" translatable="false">ca-app-pub-2463317071688739/9121133817</string>
+    <string name="ad_show_test">Show ad</string>
+    <string name="ad_status_loading">Loading ad…</string>
+    <string name="ad_status_ready">Interstitial ready</string>
+    <string name="ad_status_unavailable">Ad unavailable (check network or Private DNS)</string>
+    <string name="ad_banner_label">Advertisement</string>
+</resources>

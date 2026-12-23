@@ -1,0 +1,6 @@
+{
+  "name": "SoundPulse",
+  "description": "System-wide volume booster, bass boost, 5-band equalizer, spatial surround, home screen widget, Private DNS guard, and light/dark studio themes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
